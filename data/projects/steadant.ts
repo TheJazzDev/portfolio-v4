@@ -2,7 +2,7 @@ import type { Project } from '@/lib/types';
 
 export const steadant: Project = {
   id: 'steadant',
-  title: 'steadant',
+  title: 'Steadant',
   years: 'May 2026 – Present',
   role: 'Lead engineer (Part-time)',
   tags: ['ERP', 'Web app', 'Admin panel', 'Landing page'],
