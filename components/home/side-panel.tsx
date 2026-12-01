@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { profile } from '@/data/profile';
-import { pastVersions } from '@/data/past-versions';
+// import { pastVersions } from '@/data/past-versions';
 import { InlineLinkList } from '@/components/ui/inline-link-list';
 import { CvActions } from './cv-actions';
 

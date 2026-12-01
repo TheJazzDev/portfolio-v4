@@ -4,7 +4,7 @@ export const asikoFoods: Project = {
   id: 'asiko-foods',
   title: 'Asiko Foods',
   years: 'Jun 2026 – Sept 2026',
-  role: 'Frontend engineer',
+  role: 'Frontend engineer (Contract)',
   tags: ['Web app', 'Admin panel'],
   description:
     'An online grocery store for African and Caribbean food, for retail shoppers and wholesale buyers. There are four apps: the retail store, a wholesale portal, a catalogue for field sales and an admin.',

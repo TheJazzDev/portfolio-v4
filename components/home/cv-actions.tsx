@@ -9,7 +9,7 @@ export function CvActions() {
   return (
     <div className='mt-5 flex flex-wrap gap-2 sm:mt-6 sm:gap-3'>
       <Link
-        href={profile.cv.download}
+        href={profile.cv.href}
         className={`${base} border-ink bg-ink text-page hover:border-accent hover:bg-accent`}>
         <DownloadIcon className='size-4 shrink-0' />
         Download CV

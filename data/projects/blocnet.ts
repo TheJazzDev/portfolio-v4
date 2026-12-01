@@ -4,7 +4,7 @@ export const blocnet: Project = {
   id: 'blocnet',
   title: 'Blocnet',
   years: 'Dec 2024 – Present',
-  role: 'Founder and engineer',
+  role: 'Founder and engineer (Side project)',
   tags: ['Mobile app', 'Admin panel', 'Landing page'],
   description:
     'A social app for crypto communities. Users follow projects, read a ranked feed of project updates, join discussions, complete quests and mine rewards. A built-in custodial wallet holds, sends and tips BNT, BNB and USDT.',

@@ -4,7 +4,7 @@ export const sixtySevenHf: Project = {
   id: '67-humanitarian-foundation',
   title: '67 Humanitarian Foundation',
   years: 'Nov 2025 – Aug 2026',
-  role: 'Full-stack engineer',
+  role: 'Full-stack engineer (Contract)',
   tags: ['Web app', 'Admin panel'],
   description:
     'Membership platform for the Nigerian Army 67 Intake, with 3,600+ members in all 36 states. It has a member portal and directory, a public site that takes donations, and an admin for staff.',

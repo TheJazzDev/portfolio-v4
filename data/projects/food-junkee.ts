@@ -4,7 +4,7 @@ export const foodJunkee: Project = {
   id: 'food-junkee',
   title: 'Food Junkee',
   years: 'Nov 2025 – Mar 2026',
-  role: 'Full-stack engineer, contract',
+  role: 'Full-stack engineer (Contract)',
   tags: ['Web app', 'Admin panel'],
   description:
     'Online ordering for African and Caribbean food in the UK. Customers pay with Stripe and choose pickup or DPD delivery. Staff manage orders, the menu and shipping from an admin dashboard that updates as orders arrive.',

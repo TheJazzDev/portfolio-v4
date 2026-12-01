@@ -17,7 +17,6 @@ export const profile = {
     { label: 'X', href: 'https://x.com/jazz__dev' },
   ] satisfies SiteLink[],
   cv: {
-    view: '/resume',
-    download: '/resume?download=1',
+    href: '/Taiwo_Babarinde_CV.pdf',
   },
 };

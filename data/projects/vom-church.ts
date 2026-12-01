@@ -3,8 +3,8 @@ import type { Project } from '@/lib/types';
 export const vomChurch: Project = {
   id: 'vom-church',
   title: 'VOM Church',
-  years: '2025',
-  role: 'Lead engineer',
+  years: 'Jan 2025 - Jun 2025',
+  role: 'Lead engineer (Contract)',
   tags: ['Mobile app', 'Admin panel'],
   description:
     'A mobile app for members of Valley of Mercy church, with a web admin for staff. Members follow sermons, Bible study and prayer requests. Staff manage members, attendance and announcements.',
