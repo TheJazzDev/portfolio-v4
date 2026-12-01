@@ -1,8 +1,8 @@
 import type { Project } from '@/lib/types';
 
-export const settrium: Project = {
-  id: 'settrium',
-  title: 'Settrium',
+export const steadant: Project = {
+  id: 'steadant',
+  title: 'steadant',
   years: 'May 2026 – Present',
   role: 'Lead engineer (Part-time)',
   tags: ['ERP', 'Web app', 'Admin panel', 'Landing page'],

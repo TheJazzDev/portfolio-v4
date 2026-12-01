@@ -2,7 +2,7 @@ import { SidePanel } from '@/components/home/side-panel';
 import { Section } from '@/components/home/section';
 import { ProjectEntry } from '@/components/home/project-entry';
 import { LinkGrid } from '@/components/home/link-grid';
-import { selectedWork } from '@/data/selected-work';
+import { selectedWork } from '@/data/projects/selected-work';
 import { earlierWork } from '@/data/projects/earlier-work';
 import { tools } from '@/data/tools';
 
