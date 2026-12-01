@@ -3,7 +3,7 @@ import type { Project } from '@/lib/types';
 export const digitTally: Project = {
   id: 'digit-tally',
   title: 'Digit Tally',
-  years: '2023–now',
+  years: 'Jan 2023 – Oct 2026',
   role: 'Lead frontend engineer, Candour IT Services',
   tags: ['Web app'],
   description:
@@ -15,11 +15,11 @@ export const digitTally: Project = {
     { value: '3,800+', label: 'commits authored' },
   ],
   highlights: [
-    'I lead four frontend engineers and designed the micro-frontend setup: seven Next.js apps on separate subdomains that share one sign-in.',
+    'I led four frontend engineers and designed the micro-frontend setup: seven Next.js apps on separate subdomains that share one sign-in.',
     'Each app reaches the backend through an adapter layer, so a change in an API does not reach UI code.',
     'A serverless PDF service renders 10 document types, including invoices and payslips, in headless Chromium.',
     'Every pull request runs lint, type checks, unit tests and Playwright smoke tests. A deploy skips the apps that did not change.',
-    'We publish our component library, utilities and developer CLI to npm.',
+    'We published our component library, utilities and developer CLI to npm.',
   ],
   stack: ['Next.js', 'TypeScript', 'Turborepo', 'Redux Toolkit', 'TanStack Query', 'Tailwind CSS', 'Puppeteer', 'Playwright', 'Vercel'],
   links: [{ label: 'digit-tally.io', href: 'https://digit-tally.io' }],

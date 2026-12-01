@@ -1,6 +1,6 @@
 import { profile } from '@/data/profile';
 import { selectedWork } from '@/data/selected-work';
-import { earlierWork } from '@/data/earlier-work';
+import { earlierWork } from '@/data/projects/earlier-work';
 import { tools } from '@/data/tools';
 import { pastVersions } from '@/data/past-versions';
 import { resume } from '@/data/resume';
@@ -25,7 +25,10 @@ const unique = [...new Set(hrefs)];
 const results = await Promise.all(
   unique.map(async (href) => {
     try {
-      const response = await fetch(href, { redirect: 'follow', signal: AbortSignal.timeout(15000) });
+      const response = await fetch(href, {
+        redirect: 'follow',
+        signal: AbortSignal.timeout(15000),
+      });
       return { href, status: response.status };
     } catch {
       return { href, status: 0 };
@@ -36,7 +39,8 @@ const results = await Promise.all(
 const broken = results.filter(({ href, status }) => {
   if (status >= 200 && status < 400) return false;
   const blockedByBot =
-    BOT_BLOCKING_HOSTS.includes(new URL(href).hostname) && BOT_BLOCK_STATUSES.includes(status);
+    BOT_BLOCKING_HOSTS.includes(new URL(href).hostname) &&
+    BOT_BLOCK_STATUSES.includes(status);
   return !blockedByBot;
 });
 

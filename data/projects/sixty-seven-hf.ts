@@ -3,7 +3,7 @@ import type { Project } from '@/lib/types';
 export const sixtySevenHf: Project = {
   id: '67-humanitarian-foundation',
   title: '67 Humanitarian Foundation',
-  years: '2025–2026',
+  years: 'Nov 2025 – Aug 2026',
   role: 'Full-stack engineer',
   tags: ['Web app', 'Admin panel'],
   description:

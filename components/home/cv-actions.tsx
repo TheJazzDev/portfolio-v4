@@ -14,9 +14,6 @@ export function CvActions() {
         <DownloadIcon className='size-4 shrink-0' />
         Download CV
       </Link>
-      <Link href={profile.cv.view} className={`${base} border-ink/25 hover:border-ink`}>
-        View CV
-      </Link>
     </div>
   );
 }

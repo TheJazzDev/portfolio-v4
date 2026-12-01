@@ -3,7 +3,7 @@ import { Section } from '@/components/home/section';
 import { ProjectEntry } from '@/components/home/project-entry';
 import { LinkGrid } from '@/components/home/link-grid';
 import { selectedWork } from '@/data/selected-work';
-import { earlierWork } from '@/data/earlier-work';
+import { earlierWork } from '@/data/projects/earlier-work';
 import { tools } from '@/data/tools';
 
 export default function HomePage() {
@@ -12,7 +12,10 @@ export default function HomePage() {
       <SidePanel />
 
       <main className='min-w-0 space-y-12 px-4 py-10 sm:space-y-16 sm:px-8 sm:py-14 lg:flex-1 lg:px-12 xl:grid xl:grid-cols-[minmax(0,1fr)_15rem] xl:items-start xl:gap-x-12 xl:space-y-0 2xl:gap-x-16 2xl:px-16'>
-        <Section id='work' title='Selected work' aside={`${selectedWork.length} projects`}>
+        <Section
+          id='work'
+          title='Selected work'
+          aside={`${selectedWork.length} projects`}>
           {selectedWork.map((project) => (
             <ProjectEntry key={project.id} project={project} />
           ))}

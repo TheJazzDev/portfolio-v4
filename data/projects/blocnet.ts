@@ -3,7 +3,7 @@ import type { Project } from '@/lib/types';
 export const blocnet: Project = {
   id: 'blocnet',
   title: 'Blocnet',
-  years: '2024–now',
+  years: 'Dec 2024 – Present',
   role: 'Founder and engineer',
   tags: ['Mobile app', 'Admin panel', 'Landing page'],
   description:

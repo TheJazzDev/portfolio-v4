@@ -3,7 +3,7 @@ import type { Project } from '@/lib/types';
 export const asikoFoods: Project = {
   id: 'asiko-foods',
   title: 'Asiko Foods',
-  years: '2026–now',
+  years: 'Jun 2026 – Sept 2026',
   role: 'Frontend engineer',
   tags: ['Web app', 'Admin panel'],
   description:

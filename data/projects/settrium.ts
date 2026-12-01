@@ -3,8 +3,8 @@ import type { Project } from '@/lib/types';
 export const settrium: Project = {
   id: 'settrium',
   title: 'Settrium',
-  years: '2026–now',
-  role: 'Lead engineer',
+  years: 'May 2026 – Present',
+  role: 'Lead engineer (Part-time)',
   tags: ['ERP', 'Web app', 'Admin panel', 'Landing page'],
   description:
     'ERP for organisations that run more than one entity. Budgeting and procurement are live: multi-year budgets consolidated across subsidiaries, and purchasing from requisition and RFQ through purchase order, goods receipt, 3-way invoice matching and payment. Approved invoices and payments post to the general ledger automatically.',
