@@ -12,7 +12,7 @@ const pageLinks = [
 
 export function SidePanel() {
   return (
-    <aside className='bg-panel px-4 py-10 sm:px-8 sm:py-14 lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-5/12 lg:shrink-0 lg:flex-col lg:justify-between lg:overflow-y-auto lg:px-12 xl:w-96 xl:px-10'>
+    <aside className='bg-panel px-4 py-8 sm:px-8 lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-5/12 lg:shrink-0 lg:flex-col lg:justify-between lg:overflow-y-auto lg:px-12 xl:w-96 xl:px-10'>
       <div>
         <Image
           src='/headshot.jpg'
@@ -48,9 +48,9 @@ export function SidePanel() {
       </div>
 
       <div className='mt-10 text-xs text-muted sm:text-sm lg:mt-0'>
-        <p>
+        {/* <p>
           Previous versions of this site: <InlineLinkList links={pastVersions} />
-        </p>
+        </p> */}
         <p className='mt-1'>
           © {new Date().getFullYear()} {profile.name}
         </p>
